@@ -1,5 +1,115 @@
 [
  {
+  "so": "615/TB-VPCP",
+  "ngay": "08/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "615/TB-VPCP 08/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220548",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "221/2026/TT-BQP",
+  "ngay": "08/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "221/2026/TT-BQP 08/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220555",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "139/2026/VBHN-TT-BXD",
+  "ngay": "08/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "139/2026/VBHN-TT-BXD 08/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220554",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "77/CĐ-TTg",
+  "ngay": "08/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "77/CĐ-TTg 08/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220539",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "29/2026/TT-BVHTTDL",
+  "ngay": "08/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "29/2026/TT-BVHTTDL 08/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220553",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "2390/QĐ-TTg",
+  "ngay": "07/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "2390/QĐ-TTg 07/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220550",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "2389/QĐ-TTg",
+  "ngay": "07/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "2389/QĐ-TTg 07/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220545",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "2388/QĐ-TTg",
+  "ngay": "07/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "2388/QĐ-TTg 07/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220543",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "2386/QĐ-TTg",
+  "ngay": "07/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "2386/QĐ-TTg 07/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220542",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "107-KL/TW",
+  "ngay": "",
+  "loai": "Kết luận",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "Ban hành Kế hoạch hoàn thiện hệ thống văn bản quy phạm pháp luật để thực hiện Kết luận số 107-KL/TW ngày 17 tháng 10 năm 2026 của Bộ Chính trị về hoàn thiện hệ thống vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220542",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "2385/QĐ-TTg",
+  "ngay": "07/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "2385/QĐ-TTg 07/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220544",
+  "quet_luc": "2026-12-09"
+ },
+ {
   "so": "141/2026/VBHN-TT-BCT",
   "ngay": "07/12/2026",
   "loai": "",
@@ -7,7 +117,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "141/2026/VBHN-TT-BCT 07/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220534",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "123/2026/VBHN-TT-BNNMT",
@@ -17,7 +127,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "123/2026/VBHN-TT-BNNMT 07/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220533",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "122/2026/VBHN-NĐ-BNNMT",
@@ -27,7 +137,37 @@
   "cap": "Trung ương Nhà nước",
   "ty": "122/2026/VBHN-NĐ-BNNMT 07/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220532",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "41/CT-TTg",
+  "ngay": "07/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "41/CT-TTg 07/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220527",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "436/2026/NĐ-C",
+  "ngay": "05/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "436/2026/NĐ-CР 05/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220546",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "52/2024/NĐ",
+  "ngay": "",
+  "loai": "Quy định",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220546",
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "435/2026/NĐ-CP",
@@ -37,7 +177,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "435/2026/NĐ-CP 05/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220529",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "130/2024/NĐ-CP",
@@ -47,7 +187,17 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220529",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "434/2026/NĐ-C",
+  "ngay": "04/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "434/2026/NĐ-CР 04/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220541",
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "418/NQ-CP",
@@ -57,7 +207,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "418/NQ-CP 04/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220528",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "120/2026/VBHN-TL-BNNMT",
@@ -67,7 +217,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "120/2026/VBHN-TL-BNNMT 04/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220516",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "01/2012/QĐ-TTg",
@@ -77,7 +227,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Hướng dẫn thực hiện Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220516",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "119/2026/VBHN-TT-BNNMT",
@@ -87,7 +237,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "119/2026/VBHN-TT-BNNMT 04/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220515",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "21/2026/TT-BTP",
@@ -97,7 +247,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "21/2026/TT-BTP 04/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220530",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "07/2025/TT-BTP",
@@ -107,7 +257,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220530",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "12449/VPCP-KGVX",
@@ -117,7 +267,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "12449/VPCP-KGVX 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220522",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "2367/QĐ-TTg",
@@ -127,7 +277,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "2367/QĐ-TTg 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220495",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "2366/QĐ-TTg",
@@ -137,7 +287,27 @@
   "cap": "Trung ương Nhà nước",
   "ty": "2366/QĐ-TTg 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220521",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "1885/QĐ-KTNN",
+  "ngay": "03/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "1885/QĐ-KTNN 03/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220547",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "433/2026/NĐ-CP",
+  "ngay": "03/12/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "433/2026/NĐ-CP 03/12/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220540",
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "237/QĐ-BCĐ",
@@ -147,7 +317,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "237/QĐ-BCĐ 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220494",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "140/VBHN-TT-BCT",
@@ -157,7 +327,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "140/VBHN-TT-BCT 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220512",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "118/2026/VBHN-NĐ-BNNMT",
@@ -167,7 +337,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "118/2026/VBHN-NĐ-BNNMT 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220509",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "21/2026/VBHN-QĐ-BYT",
@@ -177,7 +347,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "21/2026/VBHN-QĐ-BYT 03/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220504",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "12394/VPCP-PL",
@@ -187,7 +357,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "12394/VPCP-PL 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220480",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "3216/QĐ-BCT",
@@ -197,7 +367,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "3216/QĐ-BCT 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220513",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "10-NQ/TW",
@@ -207,7 +377,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Ban hành Kế hoạch hành động của Bộ Công Thương thực hiện Nghị quyết số 10-NQ/TW ngày 08 tháng 6 năm 2026 của Bộ Chính trị và Nghị quyết số 280/NQ-CP ngày 22 tháng 9 năm 2026 của Chính phủ ban hành Kế hoạch hành động của Chính phủ thực hiện Nghị quyết 10-NQ/TW về phát triển kinh tế có vốn đầu tư nước",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220513",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "2360/QĐ-TTg",
@@ -217,7 +387,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "2360/QĐ-TTg 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220479",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "216/2026/TT-BQP",
@@ -227,7 +397,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "216/2026/TT-BQP 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220526",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "74/2026/TT-BKHCN",
@@ -237,7 +407,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "74/2026/TT-BKHCN 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220507",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "14/2026/VBHN-TT-BNV",
@@ -247,7 +417,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "14/2026/VBHN-TT-BNV 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220482",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "157/2016/NĐ-CP",
@@ -257,7 +427,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Hướng dẫn thực hiện chế độ, chính sách đối với Cựu chiến binh theo quy định tại Nghị định số 157/2016/NĐ-CP ngày 24 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220482",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "13/2026/VBHN-TT-BNV",
@@ -267,7 +437,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "13/2026/VBHN-TT-BNV 02/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220481",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "170/2008/QĐ-TTg",
@@ -277,7 +447,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Hướng dẫn thực hiện Quyết định số 170/2008/QĐ-TTg ngày 18 tháng 12 năm 2008 của Thủ tướng Chính phủ về chế độ bảo hiểm y tế và trợ cấp mai táng đối với thanh niên xung phong thời kỳ kháng chiến chống Pháp",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220481",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "12327/VPCP-CN",
@@ -287,7 +457,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "12327/VPCP-CN 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220449",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "2353/QĐ-TTg",
@@ -297,7 +467,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "2353/QĐ-TTg 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220444",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "973/BC-BTC",
@@ -307,7 +477,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "973/BC-BTC 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220454",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "969/BC-BTC",
@@ -317,7 +487,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "969/BC-BTC 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220455",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "432/2026/NĐ-C",
@@ -327,7 +497,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "432/2026/NĐ-CР 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220457",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "40/2012/NĐ-CP",
@@ -337,7 +507,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220457",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "413/NQ-CP",
@@ -347,7 +517,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "413/NQ-CP 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220446",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "154/2026/QĐ-CTUBND",
@@ -357,7 +527,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "154/2026/QĐ-CTUBND 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220499",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "120/2026/VBHN-NĐ-NHNN",
@@ -367,7 +537,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "120/2026/VBHN-NĐ-NHNN 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220510",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "119/2026/QĐ-UBND",
@@ -377,7 +547,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "119/2026/QĐ-UBND 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220511",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "23/2026/VBHN-NĐ-BVHTTDL",
@@ -387,7 +557,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "23/2026/VBHN-NĐ-BVHTTDL 01/12/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220465",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "174/2026/TT-BTC",
@@ -397,7 +567,7 @@
   "cap": "Trung ương Nhà nước",
   "ty": "174/2026/TT-BTC 30/11/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220536",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "394/2026/NĐ-C",
@@ -407,7 +577,37 @@
   "cap": "Trung ương Nhà nước",
   "ty": "Hướng dẫn một số quy định của Nghị định số 394/2026/NĐ-CР ngày 23 tháng 10 năm 2026 của Chính phủ quy định một số nội dung đặc thù về cơ chế quản lý tài chính đối với doanh nghiệp kinh doanh xổ số",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220536",
-  "quet_luc": "2026-12-08"
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "80/2026/TT-BCT",
+  "ngay": "30/11/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "80/2026/TT-BCT 30/11/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220537",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "2012/BCT",
+  "ngay": "",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "Ban hành \"Sửa đổi 01:2026 QCVN 11:2012/BCT Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện\"",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220537",
+  "quet_luc": "2026-12-09"
+ },
+ {
+  "so": "75/2026/TT-BNNMT",
+  "ngay": "30/11/2026",
+  "loai": "",
+  "cq": "Chính phủ",
+  "cap": "Trung ương Nhà nước",
+  "ty": "75/2026/TT-BNNMT 30/11/2026",
+  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220538",
+  "quet_luc": "2026-12-09"
  },
  {
   "so": "172/2026/TT-BTC",
@@ -470,26 +670,6 @@
   "quet_luc": "2026-12-08"
  },
  {
-  "so": "80/2026/TT-BCT",
-  "ngay": "30/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "80/2026/TT-BCT 30/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220537",
-  "quet_luc": "2026-12-08"
- },
- {
-  "so": "2012/BCT",
-  "ngay": "",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "Ban hành \"Sửa đổi 01:2026 QCVN 11:2012/BCT Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện\"",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220537",
-  "quet_luc": "2026-12-08"
- },
- {
   "so": "77/2026/TT-BCT",
   "ngay": "30/11/2026",
   "loai": "",
@@ -517,16 +697,6 @@
   "cap": "Trung ương Nhà nước",
   "ty": "76/2026/TT-BNNMT 30/11/2026",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220531",
-  "quet_luc": "2026-12-08"
- },
- {
-  "so": "75/2026/TT-BNNMT",
-  "ngay": "30/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "75/2026/TT-BNNMT 30/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220538",
   "quet_luc": "2026-12-08"
  },
  {
@@ -2828,175 +2998,5 @@
   "ty": "Ban hành Kế hoạch thực hiện Chỉ thị số 11-CT/TW ngày 20 tháng 7 năm 2026 của Bộ Chính trị về tăng cường sự lãnh đạo của Đảng và phát huy vai trò của các hội quần chúng trong giai đoạn phát triển mới",
   "nguon": "https://chinhphu.vn/?pageid=27160&docid=220238",
   "quet_luc": "2026-11-17"
- },
- {
-  "so": "361/NQ-CP",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "361/NQ-CP 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220237",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "328/NQ-CP",
-  "ngay": "",
-  "loai": "Nghị quyết",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "Sửa đổi, bổ sung một số nội dung tại Nghị quyết số 328/NQ-CP ngày 13 tháng 10 năm 2025 của Chính phủ ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 70-NQ/TW ngày 20 tháng 8 năm 2025 của Bộ Chính trị về bảo đảm an ninh năng lượng quốc gia đến năm 2030, tầm nhìn đến năm 2045",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220237",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "167/2026/TT-BTC",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "167/2026/TT-BTC 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220244",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "137/2026/VBHN-TT-BCT",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "137/2026/VBHN-TT-BCT 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220243",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "66/2026/VBHN-TT-BTC",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "66/2026/VBHN-TT-BTC 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220242",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "52/2026/QĐ-TTg",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "52/2026/QĐ-TTg 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220236",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "47/2026/NQ-CP",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "47/2026/NQ-CP 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220249",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "16/2026/NQ-CP",
-  "ngay": "",
-  "loai": "Nghị quyết",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "Sửa đổi, bổ sung Nghị quyết số 16/2026/NQ-CP ngày 07 tháng 4 năm 2026 của Chính phủ quy định về cơ chế, chính sách tháo gỡ khó khăn, vướng mắc đối với dự án đầu tư theo hình thức Xây dựng - Chuyển giao",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220249",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "46/2026/NQ-CP",
-  "ngay": "10/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "46/2026/NQ-CP 10/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220250",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "02/2026/VBHN-NĐ-BNG",
-  "ngay": "09/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "02/2026/VBHN-NĐ-BNG 09/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220241",
-  "quet_luc": "2026-11-17"
- },
- {
-  "so": "2154/QĐ-TTg",
-  "ngay": "09/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "2154/QĐ-TTg 09/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220235",
-  "quet_luc": "2026-11-16"
- },
- {
-  "so": "358/NQ-CP",
-  "ngay": "09/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "358/NQ-CP 09/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220234",
-  "quet_luc": "2026-11-16"
- },
- {
-  "so": "27-NQ/TW",
-  "ngay": "",
-  "loai": "Nghị quyết",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 28 tháng 8 năm 2026 của Bộ Chính trị về phát triển các vùng và tổ chức không gian phát triển quốc gia trong giai đoạn mới",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220234",
-  "quet_luc": "2026-11-16"
- },
- {
-  "so": "83/2026/TT-BXD",
-  "ngay": "09/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "83/2026/TT-BXD 09/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220239",
-  "quet_luc": "2026-11-16"
- },
- {
-  "so": "01/2026/VBHN-NĐ-BNG",
-  "ngay": "09/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "01/2026/VBHN-NĐ-BNG 09/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220240",
-  "quet_luc": "2026-11-16"
- },
- {
-  "so": "82/2026/TT-BXD",
-  "ngay": "07/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "82/2026/TT-BXD 07/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220229",
-  "quet_luc": "2026-11-16"
- },
- {
-  "so": "73/CĐ-TTg",
-  "ngay": "07/11/2026",
-  "loai": "",
-  "cq": "Chính phủ",
-  "cap": "Trung ương Nhà nước",
-  "ty": "73/CĐ-TTg 07/11/2026",
-  "nguon": "https://chinhphu.vn/?pageid=27160&docid=220223",
-  "quet_luc": "2026-11-16"
  }
 ]
